@@ -1,0 +1,18 @@
+{
+    "dog": {
+        "email": "jing@gmail.com",
+        "password": "dogpassword"
+    },
+    "cat": {
+        "email": "jing@gmail.com",
+        "password": "catmeow"
+    },
+    "facebook": {
+        "email": "jing@gmail.com",
+        "password": "[6Ixra54^Mc"
+    },
+    "yahoo": {
+        "email": "jing@gmail.com",
+        "password": "=cgS5wrM39#"
+    }
+}
